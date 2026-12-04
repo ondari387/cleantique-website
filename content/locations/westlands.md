@@ -5,6 +5,10 @@ seoTitle: "Cleaning, Pest Control, Moving & Logistics in Westlands, Nairobi | Cl
 description: "Office cleaning, pest control, relocation and goods transport for homes and businesses in Westlands, Nairobi, from a team that quotes in writing before starting."
 h1: "Cleaning, Pest Control, Moving & Logistics in Westlands"
 lede: "Westlands is one of Nairobi's busiest mixed-use areas - office towers, apartment blocks and retail all close together. We work with property managers, offices and households across the area on cleaning, pest control, relocation and transport."
+quickAnswer: >-
+  Cleantique serves Westlands' offices, retail and apartment blocks with office cleaning scheduled around business
+  hours, pest control for shared-wall apartment buildings, relocation, and goods transport. WhatsApp +254 793 329
+  293 for a written quote.
 image: modern-office-lounge-interior
 updated: 2026-11-13
 highlights:
@@ -12,6 +16,18 @@ highlights:
   - "Pest control for multi-tenant apartment blocks, where a problem in one unit can spread"
   - "Move-in/move-out cleaning and relocation for the area's high apartment turnover"
 testimonial: null
+faqs:
+  - q: Can office cleaning in Westlands be scheduled outside business hours?
+    a: >-
+      Yes, we schedule around your opening hours so cleaning does not disrupt staff or customers.
+  - q: How do you handle pest control in a shared-wall Westlands apartment block?
+    a: >-
+      We inspect first, since pests can move between units through shared walls and corridors, and advise whether a
+      neighbouring unit should also be treated.
+  - q: Do you relocate businesses as well as households in Westlands?
+    a: >-
+      Yes, we handle office relocation as well as household moving, including Sarit Centre-area offices and nearby
+      apartments.
 ---
 
 ## Why Westlands needs a different approach

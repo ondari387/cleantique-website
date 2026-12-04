@@ -262,9 +262,11 @@ export type Location = {
   description: string;
   h1: string;
   lede: string;
+  quickAnswer: string;
   image: string;
   highlights: string[];
   testimonial: LocationTestimonial | null;
+  faqs: Faq[];
   updated: string;
   html: string;
   toc: TocItem[];
@@ -285,9 +287,11 @@ export function getAllLocations(): Location[] {
         description: String(data.description),
         h1: String(data.h1),
         lede: String(data.lede),
+        quickAnswer: String(data.quickAnswer || data.lede),
         image: String(data.image),
         highlights: data.highlights || [],
         testimonial: (data.testimonial ?? null) as LocationTestimonial | null,
+        faqs: (data.faqs || []) as Faq[],
         updated: asDate(data.updated),
         html,
         toc,

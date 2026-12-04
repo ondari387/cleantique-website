@@ -5,6 +5,10 @@ seoTitle: "Cleaning, Pest Control, Moving & Logistics in Kilimani, Nairobi | Cle
 description: "Apartment cleaning, bed bug and cockroach control, and moving services in Kilimani, Nairobi - inspection first, written quotes, follow-up included."
 h1: "Cleaning, Pest Control, Moving & Logistics in Kilimani"
 lede: "Kilimani's apartment towers and short-let units are some of the areas we work in most often, for deep cleaning, pest control and move-in/move-out jobs."
+quickAnswer: >-
+  Cleantique serves Kilimani's apartment towers and short-let units with deep cleaning, upholstery cleaning, bed bug
+  and cockroach control suited to multi-unit buildings, and move-in/move-out cleaning timed to lease dates. WhatsApp
+  +254 793 329 293 for a written quote.
 image: steam-cleaning-sofa-upholstery
 updated: 2026-11-13
 highlights:
@@ -16,6 +20,18 @@ testimonial:
   area: "Kilimani"
   service: "Sofa cleaning"
   text: "Our sofa had stains and a smell we couldn't remove. Cleantique cleaned it thoroughly and it looks and smells fresh again. Excellent service."
+faqs:
+  - q: Can you clean an Airbnb or short-let unit on a turnaround schedule in Kilimani?
+    a: >-
+      Yes, we do same- or next-day turnaround cleaning for short-let units between guests. Tell us your usual checkout
+      time when booking.
+  - q: Will bed bugs come back from a neighbouring unit in my Kilimani building?
+    a: >-
+      Shared walls and corridors mean reinfestation from a neighbouring unit is possible. We flag this during inspection
+      and can advise whether other units should be treated too.
+  - q: Do you offer move-in or move-out cleaning timed to my lease dates?
+    a: >-
+      Yes, tell us your move date and we will schedule the clean around it.
 ---
 
 ## A high-rise, high-turnover area

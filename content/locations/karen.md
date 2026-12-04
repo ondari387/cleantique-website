@@ -5,6 +5,10 @@ seoTitle: "Cleaning, Pest Control, Moving & Logistics in Karen, Nairobi | Cleant
 description: "Cleaning, fumigation and pest control, and relocation services for homes and compounds in Karen, Nairobi, with inspection first and a written quote."
 h1: "Cleaning, Pest Control, Moving & Logistics in Karen"
 lede: "Karen's larger, often forested compounds bring more pest pressure and more space to clean than a typical in-town property, so we scope each job on-site rather than by a flat rate."
+quickAnswer: >-
+  Cleantique serves Karen with pest control scoped to the whole compound (not just the main house), full-compound deep
+  cleaning including staff quarters and outbuildings, and surveyed relocation for larger households. Inspection
+  first, written quote before work starts. WhatsApp +254 793 329 293.
 image: technician-thermal-fogging-courtyard
 updated: 2026-11-13
 highlights:
@@ -12,6 +16,18 @@ highlights:
   - "Full-compound deep cleaning, including staff quarters and outbuildings"
   - "Relocation surveyed in advance for larger households and longer driveways/access"
 testimonial: null
+faqs:
+  - q: Do you treat the whole compound or just the house in Karen?
+    a: >-
+      We inspect and quote the whole compound, including the garden, staff quarters and outbuildings, not just the main
+      house, since Karen's larger plots change where pests breed.
+  - q: How long does a full-compound deep clean take in Karen?
+    a: >-
+      It depends on the size of the property and whether staff quarters and outbuildings are included. We give you a time
+      estimate after seeing the property or photos.
+  - q: Can you move a household in Karen with a long driveway or gated access?
+    a: >-
+      Yes. We survey the property beforehand so the truck size, timing and access are planned before moving day.
 ---
 
 ## Bigger compounds, different pest pressure

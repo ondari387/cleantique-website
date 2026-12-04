@@ -5,6 +5,10 @@ seoTitle: "Cleaning, Pest Control & Logistics in Syokimau, Nairobi | Cleantique"
 description: "Cleaning, pest control and goods transport for homes, gated communities and businesses in Syokimau, along the Nairobi Expressway near JKIA."
 h1: "Cleaning, Pest Control & Logistics in Syokimau"
 lede: "Syokimau's growth along the Nairobi Expressway and near JKIA makes it a natural fit for our transport and logistics work, alongside cleaning and pest control for its many newer gated developments."
+quickAnswer: >-
+  Cleantique serves Syokimau with transport and logistics runs that benefit from Expressway and JKIA access, pest
+  control for newer gated estates, and office and residential cleaning. WhatsApp +254 793 329 293 for a written
+  quote.
 image: truck-on-nairobi-expressway
 updated: 2026-11-13
 highlights:
@@ -16,6 +20,18 @@ testimonial:
   area: "Syokimau"
   service: "Office cleaning"
   text: "Our office needed a reliable cleaning partner and Cleantique has delivered consistently. Their team is organized, discreet, and the quality is always top-notch."
+faqs:
+  - q: Do you handle one-off deliveries as well as scheduled logistics runs in Syokimau?
+    a: >-
+      Yes, we cover single deliveries through to scheduled or contract distribution runs, taking advantage of Syokimau's
+      Expressway and JKIA access.
+  - q: Why does a newer estate in Syokimau still get rodents or mosquitoes?
+    a: >-
+      Recently cleared or developed land can have early pest activity before landscaping settles in. We inspect first and
+      treat accordingly.
+  - q: Do you clean both offices and homes in Syokimau?
+    a: >-
+      Yes, we cover residential cleaning for homes and estates and office cleaning for businesses in the area.
 ---
 
 ## A growing area with its own logistics advantage
