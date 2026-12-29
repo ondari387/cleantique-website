@@ -13,7 +13,7 @@ quickAnswer: >-
   treatment, placed safely around food areas. A review visit is included to confirm the result. Get a written quote
   after a quick inspection via WhatsApp +254 793 329 293.
 image: cockroach-on-kitchen-floor
-gallery: [technician-applying-indoor-pest-treatment, cleaner-scrubbing-kitchen-counter]
+gallery: [cockroaches-beside-cooker, pest-technician-in-office]
 highlights: [Gel bait plus residual treatment, Food-area safe placement, Review visit included]
 whatsapp: cockroach control
 updated: 2026-11-03

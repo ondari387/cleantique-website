@@ -8,7 +8,7 @@ date: 2026-12-08
 author: Cleantique Solutions
 image: steam-cleaning-sofa-upholstery
 excerpt: "A general house clean wipes and vacuums a sofa's surface. Proper upholstery and carpet cleaning goes into the fabric itself, which is why it's booked separately and on its own schedule."
-services: [/services/cleaning/residential-cleaning/, /services/cleaning/]
+services: [/services/cleaning/sofa-cleaning/, /services/cleaning/upholstery-cleaning/, /services/cleaning/mattress-cleaning/]
 related: [deep-cleaning-vs-regular-cleaning, cleaning-services-cost-nairobi, prepare-home-for-professional-cleaning]
 ---
 

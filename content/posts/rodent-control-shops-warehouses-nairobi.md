@@ -6,7 +6,7 @@ description: "How rats and mice damage stock, packaging and cabling in Nairobi b
 category: pest-control
 date: 2026-11-10
 author: Cleantique Solutions
-image: brown-rat-foraging-outdoors
+image: rat-on-wooden-floor
 excerpt: "Stock damage, chewed packaging and contaminated goods cost more than most business owners expect. What a rodent control programme for shops, stores and warehouses actually involves."
 services: [/services/pest-control/rodent-control/, /services/pest-control/, /services/cleaning/office-cleaning/]
 related: [rats-in-the-house-signs-of-rodents, how-often-pest-control, fumigation-cost-nairobi]

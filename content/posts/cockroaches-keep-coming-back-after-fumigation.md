@@ -6,7 +6,7 @@ description: "The most common reasons cockroaches return after treatment, how to
 category: pest-control
 date: 2026-12-10
 author: Cleantique Solutions
-image: german-cockroach-close-up
+image: cockroach-on-sofa-illustration
 excerpt: "Cockroaches reappearing after treatment is usually one of a handful of specific causes, not a sign the treatment failed outright. Here is how to tell the difference, and what actually fixes it."
 services: [/services/pest-control/cockroach-control/, /services/pest-control/]
 related: [cockroach-infestation-kitchen, how-often-pest-control, fumigation-cost-nairobi]

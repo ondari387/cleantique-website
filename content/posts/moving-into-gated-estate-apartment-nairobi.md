@@ -6,7 +6,7 @@ description: "What most gated estates and apartment complexes in Nairobi require
 category: moving-relocation
 date: 2026-12-11
 author: Cleantique Solutions
-image: person-carrying-moving-box
+image: shelving-with-folded-bedding
 excerpt: "A move that is otherwise fully planned can still be delayed at the gate if the estate's own rules were never checked. Here is what to confirm before moving day, and who to ask."
 services: [/services/moving-relocation/home-moving/, /services/moving-relocation/]
 related: [house-moving-checklist-nairobi, common-moving-mistakes, emergency-same-day-movers-nairobi]

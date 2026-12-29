@@ -6,7 +6,7 @@ description: "A pest-by-pest, honest answer: what fumigation and pest control ac
 category: pest-control
 date: 2026-10-29
 author: Cleantique Solutions
-image: cockroach-on-kitchen-floor
+image: pests-watching-tv-on-sofa
 excerpt: "Fumigation is not one treatment that works the same way on every pest. Here is a straight answer, pest by pest, including the ones it does not touch."
 services: [/services/pest-control/, /services/pest-control/cockroach-control/, /services/pest-control/bed-bug-control/, /services/pest-control/rodent-control/]
 related: [fumigation-cost-nairobi, after-fumigation-what-to-do, how-often-pest-control]

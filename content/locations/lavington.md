@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Lavington's larger family homes with full-house deep cleaning, mosquito control for gardens
   alongside indoor pest treatment, and surveyed household moving. Inspection or survey first, written quote before
   work starts. WhatsApp +254 793 329 293.
-image: cleaner-vacuuming-living-room
+image: cleaner-wiping-ceiling-fan
 updated: 2026-11-13
 highlights:
   - "Full-house deep cleaning scoped to larger homes and gardens"

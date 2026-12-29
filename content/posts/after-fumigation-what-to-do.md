@@ -6,7 +6,7 @@ description: "A practical aftercare guide: re-entry times by treatment, what to 
 category: pest-control
 date: 2026-10-29
 author: Cleantique Solutions
-image: fumigation-technician-protective-suit
+image: woman-with-headphones-at-home
 excerpt: "The technician has left. Here is exactly what to do next: how long to stay out, what to clean, what not to touch, and what is normal to see in the days after."
 services: [/services/pest-control/, /services/pest-control/bed-bug-control/, /services/pest-control/cockroach-control/]
 related: [does-fumigation-kill-household-pests, fumigation-cost-nairobi, how-often-pest-control]

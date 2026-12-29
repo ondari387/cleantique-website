@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Ruiru with cleaning and pest control for family estates and student accommodation near the area's
   universities, plus household moving in and out of the area. Inspection first, written quote before work starts.
   WhatsApp +254 793 329 293.
-image: bed-bug-on-mattress-close-up
+image: inspecting-bed-for-bed-bugs
 updated: 2026-11-26
 highlights:
   - "Bed bug and cockroach control suited to Ruiru's dense apartment and hostel-style accommodation"

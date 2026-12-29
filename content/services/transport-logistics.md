@@ -13,7 +13,7 @@ quickAnswer: >-
   confirmed collection window, one contact for the job, and delivery confirmation when goods arrive. Covers one-off
   deliveries, scheduled runs and business distribution.
 image: truck-on-nairobi-expressway
-gallery: [delivery-truck-at-loading-bay, cargo-truck-on-open-highway]
+gallery: [movers-loading-boxes-into-truck, cargo-truck-on-open-highway]
 highlights: [Vehicle matched to the load, Confirmed collection windows, Delivery confirmation]
 whatsapp: goods transport
 updated: 2026-11-03

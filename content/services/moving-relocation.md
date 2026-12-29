@@ -13,7 +13,7 @@ quickAnswer: >-
   date, and the option to combine the move with cleaning and fumigation in one booking so the old and new place are
   both ready.
 image: movers-loading-boxes-into-truck
-gallery: [packed-boxes-and-covered-sofa-house-move, couple-unpacking-boxes-new-home]
+gallery: [bedding-packed-in-storage-boxes, bedding-packed-in-wheeled-boxes]
 highlights: ["Survey before quoting", "Written price and date", "Move, clean and fumigation in one booking"]
 whatsapp: a house or office move
 updated: 2026-11-03

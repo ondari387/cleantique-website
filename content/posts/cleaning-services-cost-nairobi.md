@@ -6,15 +6,30 @@ description: "What actually decides a cleaning quote in Nairobi - size, conditio
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: cleaner-scrubbing-kitchen-counter
-excerpt: "Cleaning prices depend on the size and condition of the space, the type of clean, the extras and how often you book. How quotes are built and how to compare them fairly."
-services: [/services/cleaning/, /services/cleaning/residential-cleaning/, /services/cleaning/office-cleaning/]
+image: scrubbing-glass-hob
+excerpt: "Cleaning prices depend on the size and condition of the space, the type of clean, the extras and how often you book. Our guide prices, how quotes are built and how to compare them fairly."
+services: [/services/cleaning/, /services/cleaning/residential-cleaning/, /services/cleaning/sofa-cleaning/]
 related: [deep-cleaning-vs-regular-cleaning, prepare-home-for-professional-cleaning, office-cleaning-checklist]
 ---
 
 Two cleaning quotes for the same house can look very different, and it is not always obvious why. One might be for a quick tidy of surfaces, the other for a deep clean that includes the inside of the oven, limescale on every tap and the dust on top of the wardrobes. Unless you know what each quote covers, you cannot compare them.
 
-This guide explains what drives the cost of professional cleaning in Nairobi, how a fair quote is put together and how to get the best value. We have not listed prices, because a figure without the details behind it is more likely to mislead than help. Instead, here is how to understand any cleaning quote you receive.
+This guide explains what drives the cost of professional cleaning in Nairobi, how a fair quote is put together and how to get the best value. It starts with our own guide prices, then shows you how to understand any cleaning quote you receive.
+
+## Our guide prices
+
+| Service | Guide price |
+|---|---|
+| [Fabric sofa](/services/cleaning/sofa-cleaning/) | KES 700 per seat |
+| Leather sofa | KES 600 per seat |
+| [Mattress](/services/cleaning/mattress-cleaning/) | KES 1,800 to KES 3,000 by size |
+| [Dining chair, seat only](/services/cleaning/upholstery-cleaning/) | KES 350 |
+| Padded bed | KES 1,800 to KES 3,600 by size |
+| [House cleaning, bedsitter](/services/cleaning/residential-cleaning/) | From KES 8,000 |
+| House cleaning, 2 bedrooms | From KES 13,000 |
+| House cleaning, 3 bedrooms | From KES 18,000 |
+
+[Closet organisation](/services/cleaning/closet-organisation/), [move-in and move-out](/services/cleaning/move-in-move-out-cleaning/), office and post-construction cleaning are quoted for each job. These were our prices in December 2026. Any travel charge is stated before you confirm.
 
 ## The main types of cleaning and why they cost differently
 

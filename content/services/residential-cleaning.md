@@ -2,27 +2,34 @@
 path: /services/cleaning/residential-cleaning/
 division: cleaning
 kind: child
-order: 21
+order: 20.5
 title: "Residential Cleaning"
-seoTitle: "House Cleaning Services in Nairobi | Cleantique Solutions"
-description: "Residential cleaning in Nairobi for houses, flats and rentals: deep cleans, weekly or fortnightly cleaning and move-out cleans against a written checklist."
+seoTitle: "House Cleaning in Nairobi from KES 8,000 | Cleantique"
+description: "House cleaning in Nairobi: bedsitters from KES 8,000, 2 bedrooms from KES 13,000, 3 bedrooms from KES 18,000. Written room-by-room checklist."
 h1: "Residential and House Cleaning Services in Nairobi"
 lede: "Deep cleans, regular upkeep and move-in or move-out cleans for houses, flats, apartments and short-term rentals. You see the room-by-room checklist before we start, and we bring the equipment and materials."
 quickAnswer: >-
   Cleantique's residential cleaning in Nairobi covers deep cleans, regular upkeep, and move-in or move-out cleans for
-  houses, flats and short-term rentals. You see a room-by-room checklist before work starts, and the team brings its
+  houses, flats and short-term rentals. Prices start from KES 8,000 for a bedsitter and KES 13,000 for two bedrooms. You see a room-by-room checklist before work starts, and the team brings its
   own equipment and cleaning materials.
-image: cleaner-vacuuming-living-room
-gallery: [steam-cleaning-sofa-upholstery, cleaner-dusting-shelves]
+image: cleaner-wiping-ceiling-fan
+gallery: [sofa-extraction-cleaning, mattress-extraction-cleaning, carpet-extraction-cleaning, cleaning-bathroom-tap]
 highlights: ["Deep, regular or move-in/out cleans", "Checklist agreed in advance", "Equipment and materials provided"]
 whatsapp: residential cleaning
-updated: 2026-11-03
+updated: 2026-12-29
 related:
-  - /services/pest-control/bed-bug-control/
-  - /services/moving-relocation/home-moving/
-  - /services/cleaning/post-construction-cleaning/
+  - /services/cleaning/sofa-cleaning/
+  - /services/cleaning/mattress-cleaning/
+  - /services/cleaning/closet-organisation/
 posts: [deep-cleaning-vs-regular-cleaning, move-in-move-out-cleaning, prepare-home-for-professional-cleaning]
+price: "From KES 8,000 by home size"
+priceFrom: 8000
 faqs:
+  - q: How much does house cleaning cost in Nairobi?
+    a: >-
+      Our starting prices are KES 8,000 for a bedsitter or studio, KES 10,000 for one bedroom, KES 13,000 for two,
+      KES 18,000 for three, KES 25,000 for four and KES 35,000 for five or more. Condition, bathrooms and extras can
+      raise the figure. You get the final price in writing first.
   - q: How long does a house deep clean take?
     a: >-
       A two-bedroom flat in average condition usually takes three to six hours with a small team. Larger homes,
@@ -60,13 +67,26 @@ Your home gets used hard. Cooking, children, pets, dust from the road and the lo
 
 We clean houses, flats, apartments, maisonettes, townhouses and short-term rentals across Nairobi.
 
+## How much does house cleaning cost?
+
+| Home | Starting price |
+|---|---|
+| Bedsitter or studio | From KES 8,000 |
+| 1 bedroom | From KES 10,000 |
+| 2 bedrooms | From KES 13,000 |
+| 3 bedrooms | From KES 18,000 |
+| 4 bedrooms | From KES 25,000 |
+| 5 bedrooms or more | From KES 35,000 |
+
+These are starting prices for a home in average condition. Inside the oven and fridge, balconies, and sofas or mattresses are priced as extras. Any travel charge is stated before you confirm, and you get the final price in writing before we start.
+
 ## Regular cleaning, deep cleaning or a move-in or move-out clean?
 
 **A deep clean is the reset.** It reaches the built-up dirt that everyday cleaning misses: grease on cabinet fronts and splashbacks, limescale on taps and showers, dust on skirting, door frames and light fittings, and dirt under and behind furniture. Book it when a home has not had proper attention for a while, before a special occasion, or before you start a regular schedule.
 
 **A regular clean keeps that standard.** Kitchens, bathrooms, floors, surfaces and bins, weekly or fortnightly. It is much quicker because the built-up work has already been done.
 
-**A move-in or move-out clean** is a deep clean of an empty property. Empty is important: we can reach every surface, inside every cupboard and behind every appliance, and the job takes less time than a deep clean of a furnished home. A move-out clean is aimed squarely at the landlord's inspection; a move-in clean means you unpack into a genuinely clean home.
+**A move-in or move-out clean** is a deep clean of an empty property. Empty is important: we can reach every surface, inside every cupboard and behind every appliance, and the job takes less time than a deep clean of a furnished home. A move-out clean is aimed squarely at the landlord's inspection; a move-in clean means you unpack into a genuinely clean home. See [move-in and move-out cleaning](/services/cleaning/move-in-move-out-cleaning/) for the full scope.
 
 **Short-term rental turnovers** sit somewhere in between. They need to be fast, consistent and photograph-ready, with bed making and restocking if you want it.
 
@@ -97,7 +117,7 @@ A regular clean covers the same rooms without the built-up work: kitchen and bat
 These are genuine specialities within our residential cleaning service, not a vague add-on. Sofas, carpets and window glass carry grime that ordinary dusting and vacuuming do not remove, and Nairobi's dust and road grime make the difference obvious within weeks.
 
 - **Carpet cleaning.** Machine extraction lifts ground-in dirt, stains and dust that regular vacuuming leaves behind, and carpets dry faster than most people expect.
-- **Upholstery cleaning.** Sofas, armchairs and dining chairs are steam cleaned to lift dust, body oils and stains from the fabric, without soaking the foam underneath.
+- **Upholstery cleaning.** See [sofa](/services/cleaning/sofa-cleaning/), [mattress](/services/cleaning/mattress-cleaning/) and [upholstery cleaning](/services/cleaning/upholstery-cleaning/) for prices. Sofas, armchairs and dining chairs are steam cleaned to lift dust, body oils and stains from the fabric, without soaking the foam underneath.
 - **Window cleaning.** Interior glass and sills are part of every deep clean. Exterior windows, including upper floors, can be added where access allows.
 
 Any of these can be booked as a standalone visit or added to a deep clean. Tell us which rooms and pieces need attention when you book.

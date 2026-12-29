@@ -6,7 +6,7 @@ description: "What last-mile delivery is, why it is the hardest part of getting 
 category: transport-logistics
 date: 2026-10-21
 author: Cleantique Solutions
-image: delivery-truck-at-loading-bay
+image: movers-loading-boxes-into-truck
 excerpt: "The last stretch from depot to doorstep is where most delivery problems happen. What last-mile delivery involves, why it is hard in Nairobi, and how businesses can improve it."
 services: [/services/transport-logistics/]
 related: [choose-transport-logistics-company-kenya, goods-transport-cost-kenya, office-relocation-checklist]

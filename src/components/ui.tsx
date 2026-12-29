@@ -117,9 +117,11 @@ export function ImageCard({
   cta = "Learn more",
   headingLevel = 3,
   priority,
+  price,
 }: {
   href: string;
   image: string;
+  price?: string;
   title: string;
   text: string;
   icon?: IconName;
@@ -143,6 +145,7 @@ export function ImageCard({
           )}
           <H className="font-ui text-[1.15rem] font-semibold leading-snug text-ink">{title}</H>
         </div>
+        {price && <p className="mt-2 font-ui text-[0.95rem] font-semibold text-brand-800">{price}</p>}
         <p className="mt-3 flex-1 leading-relaxed text-muted">{text}</p>
         <span className="mt-5 inline-flex items-center gap-2 font-ui text-[0.95rem] font-semibold text-brand-700">
           {cta}

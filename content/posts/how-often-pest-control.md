@@ -6,7 +6,7 @@ description: "How often homes, rentals, restaurants, offices and warehouses in N
 category: pest-control
 date: 2026-10-21
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: rat-at-kitchen-sink
 excerpt: "There is no single right answer. The best schedule depends on the property, the pest pressure around it and the season. Here is a practical guide for homes and businesses."
 services: [/services/pest-control/, /services/pest-control/cockroach-control/, /services/pest-control/rodent-control/]
 related: [fumigation-cost-nairobi, mosquito-control-nairobi-home, cockroach-infestation-kitchen]

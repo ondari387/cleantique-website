@@ -45,5 +45,8 @@ export function renderMarkdown(md: string): { html: string; toc: TocItem[] } {
     .replace(/<\/table>/g, "</table></div>")
     .replace(/<a href="(https?:\/\/(?!cleantique\.co\.ke)[^"]+)"/g, '<a href="$1" rel="noopener" target="_blank"');
 
+  // Keep "KES" and its number on one line.
+  html = html.replace(/KES (?=\d)/g, "KES&nbsp;");
+
   return { html, toc };
 }

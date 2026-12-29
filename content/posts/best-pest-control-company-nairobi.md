@@ -7,7 +7,7 @@ category: pest-control
 date: 2026-11-20
 updated: 2026-11-20
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: pest-technician-in-office
 excerpt: "Who is the best pest control company in Nairobi? It depends on the job. Here is an honest, dated comparison of the names that come up most, including us."
 services: [/services/pest-control/]
 related: [choosing-a-pest-control-company-kenya, fumigation-cost-nairobi, how-often-pest-control]

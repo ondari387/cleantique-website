@@ -138,11 +138,15 @@
   .prose-ct table {
     @apply w-full min-w-[560px] border-collapse overflow-hidden rounded-card text-left text-[0.97rem];
   }
+  /* Tables with up to three columns fit a phone, so prices show without swiping. */
+  .prose-ct table:not(:has(th:nth-child(4))) {
+    min-width: 0;
+  }
   .prose-ct thead th {
-    @apply bg-brand-900 px-4 py-3 font-ui font-semibold text-white;
+    @apply bg-brand-900 px-3 py-3 font-ui sm:px-4 font-semibold text-white;
   }
   .prose-ct tbody td {
-    @apply border-b border-line px-4 py-3 align-top;
+    @apply border-b border-line px-3 py-3 align-top sm:px-4;
   }
   .prose-ct tbody tr:nth-child(even) td {
     @apply bg-paper;

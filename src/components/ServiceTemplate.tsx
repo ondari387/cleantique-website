@@ -27,7 +27,7 @@ export function ServiceTemplate({ service }: { service: ServicePage }) {
 
   return (
     <>
-      <JsonLd data={serviceSchema({ name: service.h1, description: service.quickAnswer || service.description, path: service.path, serviceType: service.title, image: service.image })} />
+      <JsonLd data={serviceSchema({ name: service.h1, description: service.quickAnswer || service.description, path: service.path, serviceType: service.title, image: service.image, priceFrom: service.priceFrom })} />
       {service.faqs.length > 0 && <JsonLd data={faqSchema(service.faqs)} />}
 
       {/* Hero */}
@@ -41,6 +41,12 @@ export function ServiceTemplate({ service }: { service: ServicePage }) {
             </p>
             <h1 className="mt-3 font-display text-display-lg font-semibold text-ink">{service.h1}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{service.lede}</p>
+            {service.price && (
+              <p className="mt-5 font-ui text-xl font-semibold text-brand-800">
+                <span className="sr-only">Price: </span>
+                {service.price}
+              </p>
+            )}
             {service.quickAnswer && (
               <div className="mt-6 max-w-2xl rounded-card border border-brand-200 bg-brand-50 p-5">
                 <p className="font-ui text-[0.8rem] font-semibold uppercase tracking-wide text-brand-700">Quick answer</p>
@@ -90,9 +96,9 @@ export function ServiceTemplate({ service }: { service: ServicePage }) {
           <h2 id="sub-services" className="font-display text-display-md font-semibold text-ink">
             {division.key === "pest-control" ? "Choose the pest you are dealing with" : `Our ${division.navName.toLowerCase()} services`}
           </h2>
-          <div className={`mt-8 grid gap-6 sm:grid-cols-2 ${children.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
+          <div className={`mt-8 grid gap-6 sm:grid-cols-2 ${children.length % 4 === 0 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
             {children.map((c) => (
-              <ImageCard key={c.path} href={c.path} image={c.image} title={c.title} text={c.description} cta={`About ${c.title.toLowerCase()}`} />
+              <ImageCard key={c.path} href={c.path} image={c.image} title={c.title} text={c.description} price={c.price} cta={`About ${c.title.toLowerCase()}`} />
             ))}
           </div>
         </section>
@@ -154,7 +160,7 @@ export function ServiceTemplate({ service }: { service: ServicePage }) {
             <h2 id="related-services" className="font-display text-display-md font-semibold text-ink">Related services</h2>
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.slice(0, 3).map((r) => (
-                <ImageCard key={r.path} href={r.path} image={r.image} title={r.title} text={r.description} />
+                <ImageCard key={r.path} href={r.path} image={r.image} title={r.title} text={r.description} price={r.price} />
               ))}
             </div>
           </div>

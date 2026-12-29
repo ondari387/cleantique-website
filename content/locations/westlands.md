@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Westlands' offices, retail and apartment blocks with office cleaning scheduled around business
   hours, pest control for shared-wall apartment buildings, relocation, and goods transport. WhatsApp +254 793 329
   293 for a written quote.
-image: modern-office-lounge-interior
+image: office-cleaning-trolley
 updated: 2026-11-13
 highlights:
   - "Office and retail cleaning around Sarit Centre and the Westlands business strip"

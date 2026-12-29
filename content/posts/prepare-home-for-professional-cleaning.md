@@ -6,7 +6,7 @@ description: "A simple checklist to prepare your home before cleaners arrive, wh
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: cleaner-dusting-shelves
+image: vacuum-on-brown-carpet
 excerpt: "Twenty minutes of preparation means the team spends its time cleaning rather than tidying. A simple checklist for before, during and after a professional clean."
 services: [/services/cleaning/residential-cleaning/, /services/cleaning/]
 related: [deep-cleaning-vs-regular-cleaning, cleaning-services-cost-nairobi, move-in-move-out-cleaning]

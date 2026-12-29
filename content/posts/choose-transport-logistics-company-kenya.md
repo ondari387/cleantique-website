@@ -6,7 +6,7 @@ description: "What to look for in a transport and logistics partner in Kenya, th
 category: transport-logistics
 date: 2026-10-21
 author: Cleantique Solutions
-image: delivery-truck-at-loading-bay
+image: truck-on-nairobi-expressway
 excerpt: "Reliability in transport comes down to communication, the right vehicle and honesty about what a carrier can and cannot do. The questions to ask before you hand over your goods."
 services: [/services/transport-logistics/, /services/moving-relocation/office-relocation/]
 related: [goods-transport-cost-kenya, last-mile-delivery-kenya, office-relocation-checklist]

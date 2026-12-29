@@ -246,7 +246,7 @@ export function QuoteForm({ compact = false }: { compact?: boolean }) {
               <>
                 <Select label="Type of cleaning" k="cleaningType" opts={options.cleaningType} req errors={errors} {...fieldProps("cleaningType")} />
                 <Select label="Approximate property size" k="propertySize" opts={options.propertySize} req errors={errors} {...fieldProps("propertySize")} />
-                <Input label="Number of rooms, bathrooms or workspaces" k="rooms" placeholder="e.g. 3 bedrooms, 2 bathrooms" errors={errors} {...fieldProps("rooms")} />
+                <Input label="Rooms, seats, mattresses or items to clean" k="rooms" placeholder="e.g. 5-seater sofa, or 3 bedrooms and 2 bathrooms" errors={errors} {...fieldProps("rooms")} />
                 <Input label="Location (estate or area)" k="location" req placeholder="e.g. Syokimau" errors={errors} {...fieldProps("location")} />
                 <Select label="How often?" k="frequency" opts={options.frequency} req errors={errors} {...fieldProps("frequency")} />
               </>

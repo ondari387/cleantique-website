@@ -2,7 +2,7 @@
 path: /services/cleaning/office-cleaning/
 division: cleaning
 kind: child
-order: 22
+order: 27
 title: "Office Cleaning"
 seoTitle: "Office Cleaning Services in Nairobi | Cleantique Solutions"
 description: "Office cleaning in Nairobi done outside working hours to a written scope. Daily, weekly or scheduled commercial cleaning with quality checks."
@@ -12,17 +12,22 @@ quickAnswer: >-
   Cleantique's office cleaning in Nairobi is scheduled outside your working hours, against a written scope, with
   quality checks built in so standards stay consistent month after month. Your team arrives to a clean office without
   disruption to the working day.
-image: modern-office-lounge-interior
-gallery: [gloved-hand-wiping-cabinet-handle, cleaner-holding-cleaning-supplies]
+image: office-cleaning-trolley
+gallery: [wiping-black-worktop, basket-of-cleaning-supplies]
 highlights: [Out-of-hours scheduling, Written scope and schedule, Quality checks and reviews]
 whatsapp: office cleaning
-updated: 2026-11-03
+updated: 2026-12-29
 related:
   - /services/moving-relocation/office-relocation/
   - /services/pest-control/
-  - /services/cleaning/post-construction-cleaning/
+  - /services/cleaning/upholstery-cleaning/
 posts: [office-cleaning-checklist, cleaning-services-cost-nairobi, office-relocation-checklist]
+price: "Quoted after a site visit"
 faqs:
+  - q: How much does office cleaning cost in Nairobi?
+    a: >-
+      Offices are quoted individually, because floor area, washrooms, headcount and frequency vary so much. Share those
+      details and your preferred hours, and we will visit and send a written price per visit or per month.
   - q: Do you clean outside working hours?
     a: >-
       Yes, and for most offices that is what we recommend: early morning, evening or overnight, and weekends where
@@ -97,7 +102,7 @@ The scope is adjusted to your premises at the site visit. This is the usual star
 These are a genuine part of our office cleaning service, booked as periodic tasks alongside your regular contract rather than left out of it.
 
 - **Carpet cleaning.** Machine extraction for office carpets and carpet tiles, scheduled outside working hours so floors are dry and usable the next morning.
-- **Upholstery cleaning.** Reception seating, meeting room chairs and soft furnishings are steam cleaned to remove dust and staining that daily wiping does not reach.
+- **Upholstery cleaning.** Reception seating, meeting room chairs and soft furnishings are [cleaned as upholstery](/services/cleaning/upholstery-cleaning/) to remove dust and staining that daily wiping does not reach.
 - **Window cleaning.** Interior glass and partitions are cleaned as part of the regular scope. Exterior windows, including upper floors, are quoted separately and scheduled around access and weather.
 
 Tell us at the site visit which of these you want included on a periodic schedule, and how often.
@@ -151,6 +156,8 @@ Office cleaning means trusted access to your premises out of hours. Our approach
 - Share any building management rules on out-of-hours access.
 
 ## What affects the price of office cleaning
+
+There is no single rate for offices, so we quote after a site visit or a call. For a quick first estimate, send us your floor area, number of staff, number of washrooms and how often you want us to come.
 
 | Factor | Effect |
 |---|---|

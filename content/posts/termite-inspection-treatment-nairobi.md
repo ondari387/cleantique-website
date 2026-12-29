@@ -6,7 +6,7 @@ description: "The early warning signs of termites in a Nairobi home, how an insp
 category: pest-control
 date: 2026-12-11
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: fumigation-technician-protective-suit
 excerpt: "Termite damage is often discovered by accident, long after it started. Here are the early signs worth acting on, how an inspection works, and why waiting costs more with termites than with most pests."
 services: [/services/pest-control/]
 related: [how-often-pest-control, fumigation-cost-nairobi, choosing-a-pest-control-company-kenya]

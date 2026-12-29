@@ -6,7 +6,7 @@ description: "What to look for in a cleaning company in Nairobi, the questions t
 category: cleaning
 date: 2026-11-03
 author: Cleantique Solutions
-image: cleaner-holding-cleaning-supplies
+image: basket-of-cleaning-supplies
 excerpt: "There are hundreds of cleaning companies in Nairobi, and a 'best' or 'top 10' list rarely tells you which one will actually turn up and do a good job. Here is what to check for yourself before you book."
 services: [/services/cleaning/, /services/cleaning/residential-cleaning/, /services/cleaning/office-cleaning/]
 related: [cleaning-services-cost-nairobi, deep-cleaning-vs-regular-cleaning, prepare-home-for-professional-cleaning]

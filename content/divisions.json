@@ -38,12 +38,32 @@
     "path": "/services/cleaning/",
     "icon": "sparkle",
     "image": "mop-and-cleaning-supplies-on-tiled-floor",
-    "card": "Keep homes and workplaces clean and ready for use, from a one-off deep clean to scheduled office contracts and builders' handover cleans, all against a written checklist.",
+    "card": "Homes, sofas, mattresses, closets and workplaces cleaned against a written checklist, with guide prices you can see before you ask for a quote.",
     "whatsapp": "cleaning",
     "children": [
       {
         "name": "Residential Cleaning",
         "path": "/services/cleaning/residential-cleaning/"
+      },
+      {
+        "name": "Sofa Cleaning",
+        "path": "/services/cleaning/sofa-cleaning/"
+      },
+      {
+        "name": "Mattress Cleaning",
+        "path": "/services/cleaning/mattress-cleaning/"
+      },
+      {
+        "name": "Upholstery Cleaning",
+        "path": "/services/cleaning/upholstery-cleaning/"
+      },
+      {
+        "name": "Closet Organisation",
+        "path": "/services/cleaning/closet-organisation/"
+      },
+      {
+        "name": "Move-In & Move-Out Cleaning",
+        "path": "/services/cleaning/move-in-move-out-cleaning/"
       },
       {
         "name": "Office Cleaning",

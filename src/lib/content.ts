@@ -31,6 +31,10 @@ export type ServicePage = {
   gallery: string[];
   highlights: string[];
   whatsapp: string;
+  /** Short price line, e.g. "KES 700 per seat". Shown under the page intro and on service cards. */
+  price?: string;
+  /** Lowest published price in KES, for search engines. Leave out when the service is only quoted. */
+  priceFrom?: number;
   faqs: Faq[];
   related: string[];
   posts: string[];
@@ -143,6 +147,8 @@ export function getAllServices(): ServicePage[] {
         gallery: data.gallery || [],
         highlights: data.highlights || [],
         whatsapp: String(data.whatsapp || data.title).toLowerCase(),
+        price: data.price ? String(data.price) : undefined,
+        priceFrom: data.priceFrom ? Number(data.priceFrom) : undefined,
         faqs: data.faqs || [],
         related: data.related || [],
         posts: data.posts || [],

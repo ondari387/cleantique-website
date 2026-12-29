@@ -6,7 +6,7 @@ description: "Why cockroaches settle in kitchens, the early warning signs, where
 category: pest-control
 date: 2026-10-21
 author: Cleantique Solutions
-image: cockroach-on-kitchen-floor
+image: cockroaches-beside-cooker
 excerpt: "Cockroaches love kitchens for three reasons: food, water and warmth. Here is how to spot an infestation early, find where they hide, and stop them coming back."
 services: [/services/pest-control/cockroach-control/, /services/cleaning/residential-cleaning/, /services/pest-control/]
 related: [fumigation-cost-nairobi, how-often-pest-control, rats-in-the-house-signs-of-rodents]

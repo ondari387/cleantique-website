@@ -13,7 +13,7 @@ quickAnswer: >-
   weekend moves so your team can work on Monday morning. Everything is labelled to the new floor plan and IT equipment
   is kept together.
 image: modern-office-lounge-interior
-gallery: [packed-boxes-and-covered-sofa-house-move, delivery-truck-at-loading-bay]
+gallery: [movers-loading-boxes-into-truck, truck-on-nairobi-expressway]
 highlights: ["Evening, overnight and weekend moves", "Labelled to the new floor plan", "IT equipment kept together"]
 whatsapp: an office relocation
 updated: 2026-11-03

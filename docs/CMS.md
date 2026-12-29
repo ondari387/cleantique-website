@@ -15,7 +15,7 @@ After the one-time setup in `04-DEPLOYMENT.md` §4.5, go to `https://cleantique.
 
 Changes are saved as drafts. Click **Publish** to make them live; the site rebuilds in about a minute.
 
-Image fields take an **image key** from `src/lib/images.ts` (e.g. `bed-bug-on-mattress-close-up`). Uploading brand-new images and registering their alt text is a developer step (see `IMAGE-BRIEF.md`).
+Image fields take an **image key** from `src/lib/images.ts` (e.g. `bed-bugs-under-fabric`). Uploading brand-new images and registering their alt text is a developer step (see `IMAGE-BRIEF.md`).
 
 ## Option B: edit the files
 All content is plain Markdown/JSON in `/content`. Each Markdown file has a frontmatter block (between `---` lines) for SEO and page settings, followed by the body.
