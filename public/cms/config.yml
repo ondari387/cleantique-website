@@ -172,7 +172,7 @@ collections:
               - { label: Service, name: service, widget: string }
               - { label: Division, name: division, widget: select, options: [pest-control, cleaning, moving-relocation, transport-logistics] }
               - { label: Review text, name: text, widget: text }
-      - label: Redirects (old URL → new URL)
+      - label: Redirects (developer only, see docs/03-REDIRECTS.md)
         name: redirects
         file: content/redirects.json
         fields:
