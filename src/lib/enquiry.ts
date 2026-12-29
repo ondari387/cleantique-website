@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export * from "./enquiry-shared";
+export * from "./enquiry-shared.js";
 
 const str = (max: number) => z.string().trim().max(max);
 const req = (label: string, max = 200) =>

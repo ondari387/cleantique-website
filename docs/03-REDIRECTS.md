@@ -1,6 +1,6 @@
 # 3. Redirect plan (old WordPress URLs → new URLs)
 
-All 45 known URLs from the current site are permanently redirected (HTTP 308, treated by Google as a permanent redirect, like 301). The list lives in `content/redirects.json` and is applied by `next.config.mjs`. It can also be edited in the CMS under **Settings → Redirects**.
+All 45 known URLs from the current site are permanently redirected (HTTP 308, treated by Google as a permanent redirect, like 301). The list lives in `content/redirects.json` and is applied by `vercel.json`. After changing the list, then run `npm run sync:redirects` and commit both `content/redirects.json` and `vercel.json` (the build stops if they differ). An edit made only in the CMS will not deploy until that is done.
 
 ## Principles
 
@@ -62,7 +62,7 @@ All 45 known URLs from the current site are permanently redirected (HTTP 308, tr
 
 ## After launch
 
-1. In Google Search Console, open **Pages → Not found (404)** weekly for the first two months and add any missing old URLs to `content/redirects.json`.
+1. In Google Search Console, open **Pages → Not found (404)** weekly for the first two months and add any missing old URLs to `content/redirects.json`, then run `npm run sync:redirects`.
 2. Keep the redirects in place permanently. They cost nothing and protect existing links.
 3. If the old site had URLs with query strings or uploads that were linked externally (e.g. `/wp-content/uploads/...` PDFs), add rules for any that show up in Search Console.
 4. Update Google Business Profile, social profiles and directory listings to point at the new URLs directly.

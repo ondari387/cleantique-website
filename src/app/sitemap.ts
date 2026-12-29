@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { getAllLocations, getAllPosts, getAllServices, postCategories } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const today = new Date().toISOString().slice(0, 10);
   const core = [

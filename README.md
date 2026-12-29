@@ -24,7 +24,7 @@ npm run build && npm start                    # then, in another terminal:
 BASE=http://localhost:3000 npm run check:links  # crawl every page in the sitemap
 ```
 
-Copy `.env.example` to `.env.local` and fill in values. The site runs locally without any of them; the quote form stores submissions in `.data/enquiries.json` when no database is configured.
+Copy `.env.example` to `.env.local` and fill in values. The site runs locally without any of them. Under `npx vercel dev` the quote form stores submissions in `.data/enquiries.json` when no database is configured.
 
 ## Where things are
 
@@ -37,12 +37,15 @@ Copy `.env.example` to `.env.local` and fill in values. The site runs locally wi
 | Service divisions and mega menu | `content/divisions.json` |
 | General FAQs | `content/faqs.json` |
 | Customer reviews | `content/reviews.json` |
-| Old-URL redirects | `content/redirects.json` |
+| Old-URL redirects | `content/redirects.json`, then `npm run sync:redirects` |
+| Security headers, image sizes, URL rules | `vercel.json` |
 | Images and alt text | `public/images/` + `src/lib/images.ts` |
 | Logo (original SVG, unchanged) | `public/brand/cleantique-logo-green.svg` |
 | Design tokens (brand colours, fonts) | `tailwind.config.ts`, `src/app/layout.tsx` |
-| Quote form | `src/components/QuoteForm.tsx`, `src/app/api/enquiry/route.ts` |
-| Enquiries inbox | `/admin/enquiries/` (password protected) |
+| Quote form | `src/components/QuoteForm.tsx`, `api/enquiry.ts` |
+| Enquiries inbox | `/admin/enquiries/` (password protected): `api/admin/enquiries/`, `src/lib/admin-auth.ts`, `src/lib/admin-page.ts` |
 | Content editor | `/cms/` (Decap CMS, GitHub sign-in) |
+
+The public pages are a static export (`out/`). Anything that needs a server lives in `/api` as Vercel Functions, so the quote form, enquiries inbox, content-editor sign-in and resized photos work on Vercel or with `npx vercel dev`, not with `npm run dev` or `npm start`. Files in `/api`, and the files they import, must use relative imports ending in `.js`.
 
 Full documentation, the SEO strategy, deployment steps and launch checklist are in [`docs/`](docs/).

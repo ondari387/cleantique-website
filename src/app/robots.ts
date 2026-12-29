@@ -24,6 +24,8 @@ const aiCrawlers = [
 ];
 
 /** Set NEXT_PUBLIC_NOINDEX=1 on staging/preview deployments to block all crawling. */
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   if (process.env.NEXT_PUBLIC_NOINDEX === "1") {
     return { rules: [{ userAgent: "*", disallow: "/" }] };

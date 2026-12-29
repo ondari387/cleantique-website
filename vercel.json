@@ -1,0 +1,301 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "trailingSlash": true,
+  "images": {
+    "sizes": [
+      16,
+      32,
+      48,
+      64,
+      96,
+      128,
+      256,
+      384,
+      640,
+      750,
+      828,
+      1080,
+      1200,
+      1920,
+      2048,
+      3840
+    ],
+    "formats": [
+      "image/avif",
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2678400,
+    "localPatterns": [
+      {
+        "pathname": "^/(images|brand)/.*$",
+        "search": ""
+      }
+    ]
+  },
+  "rewrites": [
+    {
+      "source": "/admin/enquiries{/}?",
+      "destination": "/api/admin/enquiries"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/pest-control-nairobi{/}?",
+      "destination": "/services/pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/cockroach-fumigation-nairobi{/}?",
+      "destination": "/services/pest-control/cockroach-control/",
+      "permanent": true
+    },
+    {
+      "source": "/services/bedbug-fumigation{/}?",
+      "destination": "/services/pest-control/bed-bug-control/",
+      "permanent": true
+    },
+    {
+      "source": "/mosquito-fumigation-nairobi{/}?",
+      "destination": "/services/pest-control/mosquito-control/",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-control-nairobi{/}?",
+      "destination": "/services/pest-control/rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/movers-nairobi{/}?",
+      "destination": "/services/moving-relocation/",
+      "permanent": true
+    },
+    {
+      "source": "/home-relocation{/}?",
+      "destination": "/services/moving-relocation/home-moving/",
+      "permanent": true
+    },
+    {
+      "source": "/office-relocation{/}?",
+      "destination": "/services/moving-relocation/office-relocation/",
+      "permanent": true
+    },
+    {
+      "source": "/cleaning-services-nairobi{/}?",
+      "destination": "/services/cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/office-cleaning{/}?",
+      "destination": "/services/cleaning/office-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/post-construction-cleaning{/}?",
+      "destination": "/services/cleaning/post-construction-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/transport-logistics-nairobi{/}?",
+      "destination": "/services/transport-logistics/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us{/}?",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/cleaning-process{/}?",
+      "destination": "/our-process/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/faq{/}?",
+      "destination": "/faqs/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/customer-reviews{/}?",
+      "destination": "/reviews/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/privacy-policy{/}?",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/terms-of-service{/}?",
+      "destination": "/terms-of-service/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us{/}?",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/free-quote{/}?",
+      "destination": "/request-quote/",
+      "permanent": true
+    },
+    {
+      "source": "/services/office-cleaning{/}?",
+      "destination": "/services/cleaning/office-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/commercial{/}?",
+      "destination": "/services/cleaning/office-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/move-in-out-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/residental{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/recurring-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/short-term-rentals{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/airbnb-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/apartment-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/deep-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/house-cleaning{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/category/cleaning{/}?",
+      "destination": "/blog/category/cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/category/pest-control{/}?",
+      "destination": "/blog/category/pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/category/moving-relocation{/}?",
+      "destination": "/blog/category/moving-relocation/",
+      "permanent": true
+    },
+    {
+      "source": "/category/transport-logistics{/}?",
+      "destination": "/blog/category/transport-logistics/",
+      "permanent": true
+    },
+    {
+      "source": "/cost-of-fumigation-in-nairobi{/}?",
+      "destination": "/blog/fumigation-cost-nairobi/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-rid-of-bed-bugs-nairobi{/}?",
+      "destination": "/blog/how-to-get-rid-of-bed-bugs-kenya/",
+      "permanent": true
+    },
+    {
+      "source": "/cockroach-infestation-signs-and-treatment{/}?",
+      "destination": "/blog/cockroach-infestation-kitchen/",
+      "permanent": true
+    },
+    {
+      "source": "/moving-house-in-nairobi-checklist{/}?",
+      "destination": "/blog/house-moving-checklist-nairobi/",
+      "permanent": true
+    },
+    {
+      "source": "/office-relocation-guide-nairobi{/}?",
+      "destination": "/blog/office-relocation-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/post-construction-cleaning-what-it-includes{/}?",
+      "destination": "/blog/post-construction-cleaning-checklist-kenya/",
+      "permanent": true
+    },
+    {
+      "source": "/choosing-a-logistics-partner-nairobi{/}?",
+      "destination": "/blog/choose-transport-logistics-company-kenya/",
+      "permanent": true
+    },
+    {
+      "source": "/the-deep-cleaning-and-organizing{/}?",
+      "destination": "/blog/deep-cleaning-vs-regular-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/house-cleaning-services-before-moving-in{/}?",
+      "destination": "/blog/move-in-move-out-cleaning/",
+      "permanent": true
+    },
+    {
+      "source": "/the-importance-of-regular-mattress-cleaning-for-better-sleep{/}?",
+      "destination": "/services/cleaning/residential-cleaning/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
