@@ -6,8 +6,8 @@
  * and mobile mail clients. Colors and type match the site's Tailwind tokens
  * (see tailwind.config.ts) so the email reads as the same brand as the site.
  */
-import { escapeHtml } from "./email";
-import { divisionLabels, type DivisionKey } from "./enquiry-shared";
+import { escapeHtml } from "./email.js";
+import { divisionLabels, type DivisionKey } from "./enquiry-shared.js";
 
 const colors = {
   brand900: "#173A06", // header band

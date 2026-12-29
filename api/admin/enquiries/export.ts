@@ -1,12 +1,12 @@
-import { listEnquiries } from "@/lib/enquiry-store";
+import { adminDenied } from "../../../src/lib/admin-auth.js";
+import { listEnquiries } from "../../../src/lib/enquiry-store.js";
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
 
 const esc = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
 
-// Protected by HTTP Basic Auth in src/middleware.ts
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = adminDenied(req);
+  if (denied) return denied;
   const rows = await listEnquiries(5000);
   const detailKeys = Array.from(new Set(rows.flatMap((r) => Object.keys(r.details))));
   const header = ["id", "created_at", "status", "division", "name", "phone", "email", ...detailKeys, "source_page", "notes"];
@@ -18,6 +18,7 @@ export async function GET() {
   const csv = [header.map(esc).join(","), ...lines].join("\n");
   return new Response(csv, {
     headers: {
+      "Cache-Control": "private, no-store",
       "Content-Type": "text/csv; charset=utf-8",
       "Content-Disposition": `attachment; filename="cleantique-enquiries-${new Date().toISOString().slice(0, 10)}.csv"`,
     },

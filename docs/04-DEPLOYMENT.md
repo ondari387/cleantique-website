@@ -1,6 +1,6 @@
 # 4. Deployment instructions
 
-The site is a standard Next.js 15 app. The recommended host is **Vercel** (free Hobby tier works for testing; a Pro plan is recommended for a business site). Any Node.js host that supports Next.js also works.
+The site is a Next.js 15 static export plus a few Vercel Functions in `/api`. The recommended host is **Vercel** (free Hobby tier works for testing; a Pro plan is recommended for a business site). The quote form, enquiries inbox, redirects and image resizing rely on Vercel (`/api` and `vercel.json`), so another host would need its own version of those.
 
 ## 4.1 What you need
 
@@ -77,7 +77,8 @@ If `ADMIN_USER`/`ADMIN_PASSWORD` are not set, the admin area returns 404 rather 
 ```bash
 npm install
 cp .env.example .env.local   # optional
-npm run dev                  # http://localhost:3000
+npm run dev                  # pages only, http://localhost:3000
+npx vercel dev               # pages plus quote form and enquiries inbox
 ```
 
 Without `DATABASE_URL`, local quote submissions are saved to `.data/enquiries.json`; without `RESEND_API_KEY`, no email is sent (the server logs a note). To view `/admin/enquiries/` locally, set `ADMIN_USER` and `ADMIN_PASSWORD` in `.env.local`.
@@ -86,5 +87,5 @@ Without `DATABASE_URL`, local quote submissions are saved to `.data/enquiries.js
 
 - Content: use `/cms/`, or edit files in `content/` and push.
 - New images: add to `public/images/`, register in `src/lib/images.ts` with alt text, reference the key in content.
-- New redirects: `content/redirects.json`.
+- New redirects: edit `content/redirects.json`, then run `npm run sync:redirects` and commit both `content/redirects.json` and `vercel.json` (the build stops if they differ).
 - Business details (phone, hours, areas, social links): `content/site.json`.

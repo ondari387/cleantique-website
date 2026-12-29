@@ -1,11 +1,8 @@
-import { NextResponse } from "next/server";
-import { enquiryDetails, enquirySchema, type DivisionKey } from "@/lib/enquiry";
-import { newEnquiryId, saveEnquiry } from "@/lib/enquiry-store";
-import { sendEmail } from "@/lib/email";
-import { customerConfirmationEmail, internalQuoteRequestEmail } from "@/lib/email-templates";
+import { enquiryDetails, enquirySchema, type DivisionKey } from "../src/lib/enquiry.js";
+import { newEnquiryId, saveEnquiry } from "../src/lib/enquiry-store.js";
+import { sendEmail } from "../src/lib/email.js";
+import { customerConfirmationEmail, internalQuoteRequestEmail } from "../src/lib/email-templates.js";
 
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
 
 /* Best-effort in-memory rate limit: 5 submissions per IP per 10 minutes per server instance. */
 const hits = new Map<string, number[]>();
@@ -33,14 +30,14 @@ async function verifyTurnstile(token: string | undefined, ip: string) {
 export async function POST(req: Request) {
   const ip = (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
   if (rateLimited(ip)) {
-    return NextResponse.json({ ok: false, error: "Too many requests. Please wait a few minutes, or contact us on WhatsApp." }, { status: 429 });
+    return Response.json({ ok: false, error: "Too many requests. Please wait a few minutes, or contact us on WhatsApp." }, { status: 429 });
   }
 
   let body: unknown;
   try {
     body = await req.json();
   } catch {
-    return NextResponse.json({ ok: false, error: "Invalid request." }, { status: 400 });
+    return Response.json({ ok: false, error: "Invalid request." }, { status: 400 });
   }
 
   const parsed = enquirySchema.safeParse(body);
@@ -51,17 +48,17 @@ export async function POST(req: Request) {
       if (!fieldErrors[key]) fieldErrors[key] = issue.message;
     }
     // A filled honeypot is treated as success so bots learn nothing.
-    if (fieldErrors.company) return NextResponse.json({ ok: true, id: "CT-RECEIVED" });
-    return NextResponse.json({ ok: false, error: "Please check the highlighted fields.", fieldErrors }, { status: 422 });
+    if (fieldErrors.company) return Response.json({ ok: true, id: "CT-RECEIVED" });
+    return Response.json({ ok: false, error: "Please check the highlighted fields.", fieldErrors }, { status: 422 });
   }
   const e = parsed.data;
 
   // Submissions completed in under 3 seconds are almost always automated.
   if (e.startedAt && Date.now() - e.startedAt < 3000) {
-    return NextResponse.json({ ok: true, id: "CT-RECEIVED" });
+    return Response.json({ ok: true, id: "CT-RECEIVED" });
   }
   if (!(await verifyTurnstile(e.turnstileToken, ip))) {
-    return NextResponse.json({ ok: false, error: "We could not verify the security check. Please try again." }, { status: 400 });
+    return Response.json({ ok: false, error: "We could not verify the security check. Please try again." }, { status: 400 });
   }
 
   const id = newEnquiryId();
@@ -119,10 +116,10 @@ export async function POST(req: Request) {
   if (errors.length) console.error(`[enquiry ${id}]`, errors.join(" | "));
 
   if (!stored && !emailed) {
-    return NextResponse.json(
+    return Response.json(
       { ok: false, error: "Your request could not be sent right now. Please contact us on WhatsApp or call +254 793 329 293." },
       { status: 500 },
     );
   }
-  return NextResponse.json({ ok: true, id });
+  return Response.json({ ok: true, id });
 }

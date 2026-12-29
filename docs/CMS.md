@@ -11,7 +11,7 @@ After the one-time setup in `04-DEPLOYMENT.md` §4.5, go to `https://cleantique.
 | Change phone, email, hours, service areas, social links, analytics IDs | **Settings → Business details** |
 | Edit general FAQs | **Settings → General FAQs** |
 | Add a customer review (with permission) | **Settings → Customer reviews** |
-| Add a redirect when you change a URL | **Settings → Redirects** |
+| Add a redirect when you change a URL | Ask your developer (see `03-REDIRECTS.md`); an edit under **Settings → Redirects** alone will stop the site from updating |
 
 Changes are saved as drafts. Click **Publish** to make them live; the site rebuilds in about a minute.
 

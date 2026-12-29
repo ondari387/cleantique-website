@@ -1,15 +1,9 @@
-import { cookies } from "next/headers";
-
-export const runtime = "nodejs";
-export const dynamic = "force-dynamic";
-
 /** Step 2 of the GitHub OAuth flow: exchanges the code and hands the token to Decap CMS. */
 export async function GET(req: Request) {
-  const url = new URL(req.url);
+  const url = new URL(req.url, "https://localhost");
   const code = url.searchParams.get("code");
   const state = url.searchParams.get("state");
-  const jar = await cookies();
-  const expected = jar.get("cms_oauth_state")?.value;
+  const expected = /(?:^|;\s*)cms_oauth_state=([a-f0-9]+)/.exec(req.headers.get("cookie") || "")?.[1];
 
   const respond = (status: "success" | "error", content: Record<string, string>) => {
     const payload = JSON.stringify(`authorization:github:${status}:${JSON.stringify(content)}`);
