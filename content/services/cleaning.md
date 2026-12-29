@@ -4,19 +4,19 @@ division: cleaning
 kind: parent
 order: 20
 title: "Professional Cleaning"
-seoTitle: "Cleaning Services in Nairobi | Homes & Offices | Cleantique"
-description: "Professional cleaning in Nairobi for homes, offices and new builds. Routine and deep cleans, office contracts and post-construction cleans to a written checklist."
+seoTitle: "Cleaning Services in Nairobi with Prices | Cleantique"
+description: "Cleaning services in Nairobi for homes and offices: sofas KES 700 a seat, mattresses from KES 1,800, house cleaning from KES 8,000. Free written quotes."
 h1: "Professional Cleaning Services in Nairobi"
 lede: "Homes, offices and newly built or renovated properties each need a different kind of clean. We agree a written checklist before we start, bring the equipment and materials, and come back to put right anything in scope that was missed."
 quickAnswer: >-
-  Cleantique's professional cleaning covers residential, office and post-construction jobs in Nairobi, each against a
-  written checklist agreed before work starts. The team brings its own equipment and materials, and returns to fix
+  Cleantique's professional cleaning covers homes, sofas, mattresses, upholstery, closets, move-in and move-out
+  cleans, offices and post-construction jobs in Nairobi, each against a written checklist agreed before work starts. The team brings its own equipment and materials, and returns to fix
   anything in scope that was missed, at no extra cost.
 image: mop-and-cleaning-supplies-on-tiled-floor
 gallery: [wiping-black-worktop, wiping-leather-sofa, living-room-with-cleaning-equipment, cleaning-gas-hob]
 highlights: [Written checklist agreed first, Equipment and materials provided, In-scope misses fixed at no cost]
 whatsapp: cleaning
-updated: 2026-11-03
+updated: 2026-12-29
 related:
   - /services/pest-control/
   - /services/moving-relocation/home-moving/
@@ -63,6 +63,21 @@ faqs:
 Cleaning is easy to promise and easy to do badly. The difference between a clean that you notice and one that you do not usually comes down to three things: agreeing exactly what is included before anyone arrives, using the right method and product for each surface, and checking the work before the team leaves.
 
 Cleantique provides cleaning for homes, offices and properties coming off a building site. Each service has its own scope, equipment and checklist, and you see that checklist before we start.
+
+## Our cleaning services and prices
+
+| Service | Guide price |
+|---|---|
+| [House cleaning](/services/cleaning/residential-cleaning/) | From KES 8,000 for a bedsitter, KES 13,000 for 2 bedrooms |
+| [Sofa cleaning](/services/cleaning/sofa-cleaning/) | KES 700 per seat, leather KES 600 per seat |
+| [Mattress cleaning](/services/cleaning/mattress-cleaning/) | KES 1,800 to KES 3,000 by size |
+| [Upholstery cleaning](/services/cleaning/upholstery-cleaning/) | Dining chairs KES 350 a seat, padded beds from KES 1,800 |
+| [Closet organisation](/services/cleaning/closet-organisation/) | Quoted from a photo |
+| [Move-in and move-out cleaning](/services/cleaning/move-in-move-out-cleaning/) | Quoted by rooms and condition |
+| [Office cleaning](/services/cleaning/office-cleaning/) | Quoted after a site visit |
+| [Post-construction cleaning](/services/cleaning/post-construction-cleaning/) | Quoted by size and condition |
+
+Guide prices can change with size, fabric, condition and access. Any travel charge is stated before you confirm, and you get the final price in writing before we start.
 
 ## Routine, deep, commercial and post-construction cleaning
 

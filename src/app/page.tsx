@@ -53,7 +53,9 @@ const processByDivision = [
 
 const featured = [
   { href: "/services/pest-control/bed-bug-control/", image: "bed-bug-on-bedding-close-up", title: "Bed bug control", text: "Two treatments about 10 to 14 days apart, a thorough inspection of beds, frames and furniture, and a preparation checklist so the treatment works first time." },
-  { href: "/services/cleaning/residential-cleaning/", image: "sofa-extraction-cleaning", title: "Residential cleaning", text: "Deep cleans, weekly or fortnightly upkeep and move-out cleans for houses, flats and short-term rentals, against a checklist you see first." },
+  { href: "/services/cleaning/sofa-cleaning/", image: "sofa-extraction-cleaning", title: "Sofa cleaning", text: "Fabric sofas at KES 700 per seat, cleaned in your sitting room with stains treated and the dirt extracted. A five-seater set is KES 3,500." },
+  { href: "/services/cleaning/mattress-cleaning/", image: "mattress-extraction-cleaning", title: "Mattress cleaning", text: "From KES 1,800 for a single to KES 3,000 for a king, cleaned in your bedroom with as little water as possible so it dries sooner." },
+  { href: "/services/cleaning/residential-cleaning/", image: "cleaner-wiping-ceiling-fan", title: "Residential cleaning", text: "From KES 8,000. Deep cleans, weekly or fortnightly upkeep and move-out cleans for houses, flats and short-term rentals, against a checklist you see first." },
   { href: "/services/moving-relocation/home-moving/", image: "bedding-packed-in-storage-boxes", title: "Home moving", text: "From a bedsitter to a family house: survey, written quote, furniture protection, dismantling and reassembly, and every box labelled by room." },
   { href: "/services/cleaning/post-construction-cleaning/", image: "cleaner-with-bucket-and-supplies", title: "Post-construction cleaning", text: "Builders' dust, cement, grout haze, paint and adhesive removed in stages with surface-safe methods, timed to your handover." },
 ];

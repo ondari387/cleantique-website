@@ -2,7 +2,7 @@
 path: /services/cleaning/post-construction-cleaning/
 division: cleaning
 kind: child
-order: 23
+order: 28
 title: "Post-Construction Cleaning"
 seoTitle: "Post-Construction Cleaning in Nairobi | Cleantique"
 description: "After-builders cleaning in Nairobi: dust, cement, grout haze, paint and adhesive removed in stages with surface-safe methods, timed to your handover."
@@ -15,13 +15,18 @@ image: cleaner-with-bucket-and-supplies
 gallery: [wiping-cooker-hood, cleaning-bathroom-tap]
 highlights: [Staged dust and residue removal, Surface-safe methods tested first, Scheduled to your handover]
 whatsapp: post-construction cleaning
-updated: 2026-10-21
+updated: 2026-12-29
 related:
   - /services/cleaning/residential-cleaning/
   - /services/pest-control/
   - /services/moving-relocation/home-moving/
 posts: [post-construction-cleaning-checklist-kenya, cleaning-services-cost-nairobi, move-in-move-out-cleaning]
+price: "Quoted by size and condition"
 faqs:
+  - q: How much does post-construction cleaning cost?
+    a: >-
+      It is quoted by floor area, the stage of the work, the finishes and how much residue is left. Send photos or a
+      short video for a first idea. Larger sites need a visit before we confirm a written price.
   - q: How long does post-construction cleaning take?
     a: >-
       It depends on the size of the property, the finishes and how much residue is left. A two- or three-bedroom

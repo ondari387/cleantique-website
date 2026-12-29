@@ -8,7 +8,7 @@ date: 2026-10-21
 author: Cleantique Solutions
 image: wiping-kitchen-worktop
 excerpt: "A move-out clean gets the property ready for inspection. A move-in clean means you unpack into a genuinely clean home. What each covers, when to book and what landlords look for."
-services: [/services/cleaning/residential-cleaning/, /services/moving-relocation/home-moving/, /services/pest-control/bed-bug-control/]
+services: [/services/cleaning/move-in-move-out-cleaning/, /services/moving-relocation/home-moving/, /services/pest-control/bed-bug-control/]
 related: [house-moving-checklist-nairobi, deep-cleaning-vs-regular-cleaning, common-moving-mistakes]
 ---
 

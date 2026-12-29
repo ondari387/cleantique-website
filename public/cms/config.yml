@@ -69,6 +69,8 @@ collections:
       - { label: Gallery image keys, name: gallery, widget: list, required: false }
       - { label: Highlights, name: highlights, widget: list, required: false }
       - { label: WhatsApp service phrase, name: whatsapp, widget: string, hint: "Used in: 'I would like a quotation for …'" }
+      - { label: Price line, name: price, widget: string, required: false, hint: "Shown at the top of the page and on cards, e.g. KES 700 per seat. Also update the price table in the text." }
+      - { label: Lowest price in KES, name: priceFrom, widget: number, required: false, hint: "For search engines. Leave empty if the service is only quoted." }
       - { label: Last updated, name: updated, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: Related service paths, name: related, widget: list, required: false }
       - { label: Related article slugs, name: posts, widget: list, required: false }

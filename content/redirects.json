@@ -94,7 +94,7 @@
     },
     {
       "from": "/services/move-in-out-cleaning/",
-      "to": "/services/cleaning/residential-cleaning/"
+      "to": "/services/cleaning/move-in-move-out-cleaning/"
     },
     {
       "from": "/services/residental/",

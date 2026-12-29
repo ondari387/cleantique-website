@@ -226,6 +226,14 @@ export const images = {
     "cockroach-on-sofa-illustration", 1254, 836,
     "Humorous illustration of a giant cockroach lying on a white sofa with a drink", "client-supplied",
   ),
+  "hanging-wardrobe-organisers": img(
+    "hanging-wardrobe-organisers", 1254, 940,
+    "Mesh hanging organisers filled with rolled clothes in a wooden wardrobe", "client-supplied",
+  ),
+  "bags-and-caps-on-wardrobe-hooks": img(
+    "bags-and-caps-on-wardrobe-hooks", 1536, 1024,
+    "Handbags and caps hung on hooks inside a tidy wardrobe", "client-supplied",
+  ),
 } satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;

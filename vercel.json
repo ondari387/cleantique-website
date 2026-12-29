@@ -157,7 +157,7 @@
     },
     {
       "source": "/services/move-in-out-cleaning{/}?",
-      "destination": "/services/cleaning/residential-cleaning/",
+      "destination": "/services/cleaning/move-in-move-out-cleaning/",
       "permanent": true
     },
     {

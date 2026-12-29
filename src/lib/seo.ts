@@ -141,7 +141,7 @@ export function breadcrumbSchema(items: Crumb[]) {
   };
 }
 
-export function serviceSchema(s: { name: string; description: string; path: string; serviceType: string; image?: string }) {
+export function serviceSchema(s: { name: string; description: string; path: string; serviceType: string; image?: string; priceFrom?: number }) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -150,6 +150,9 @@ export function serviceSchema(s: { name: string; description: string; path: stri
     description: s.description,
     url: absoluteUrl(s.path),
     image: s.image ? absoluteUrl(getImage(s.image).src) : undefined,
+    offers: s.priceFrom
+      ? { "@type": "Offer", url: absoluteUrl(s.path), priceSpecification: { "@type": "PriceSpecification", minPrice: s.priceFrom, priceCurrency: "KES" } }
+      : undefined,
     provider: { "@id": BUSINESS_ID },
     areaServed: { "@type": "City", name: "Nairobi" },
   };
