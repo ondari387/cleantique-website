@@ -6,7 +6,7 @@ description: "Why pest control and deep cleaning are usually booked together bef
 category: cleaning
 date: 2026-12-08
 author: Cleantique Solutions
-image: couple-unpacking-boxes-new-home
+image: pests-asleep-in-bed
 excerpt: "A new house can look spotless and still carry a pest problem the previous occupants never mentioned, and a pest-free house can still need a deep clean before it's genuinely ready to live in. Here is why both matter, and in what order."
 services: [/services/cleaning/residential-cleaning/, /services/pest-control/, /services/moving-relocation/home-moving/]
 related: [move-in-move-out-cleaning, fumigation-cost-nairobi, house-movers-cost-nairobi]

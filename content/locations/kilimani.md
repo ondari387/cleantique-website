@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Kilimani's apartment towers and short-let units with deep cleaning, upholstery cleaning, bed bug
   and cockroach control suited to multi-unit buildings, and move-in/move-out cleaning timed to lease dates. WhatsApp
   +254 793 329 293 for a written quote.
-image: steam-cleaning-sofa-upholstery
+image: sofa-extraction-cleaning
 updated: 2026-11-13
 highlights:
   - "Deep cleaning and upholstery cleaning for apartments, including Airbnb and short-let turnarounds"

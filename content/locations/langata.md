@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Lang'ata with pest control for homes near open land and the national park edge, cleaning for
   houses and gated estates, and household moving. Inspection first, written quote before work starts. WhatsApp +254
   793 329 293.
-image: cleaner-vacuuming-living-room
+image: living-room-with-cleaning-equipment
 updated: 2026-11-26
 highlights:
   - "Pest control that accounts for properties bordering open land or the national park edge"

@@ -32,7 +32,7 @@ export default function ContactPage() {
       <PageHero
         crumbs={[{ name: "Contact", path: "/contact/" }]}
         title="Contact Cleantique Solutions"
-        image="woman-relaxing-on-sofa-at-home"
+        image="woman-offering-handshake"
         lede={<p>Tell us what you are dealing with and we will come back with the next steps and a quote. A photo on WhatsApp is usually the quickest route to an accurate price.</p>}
       />
 

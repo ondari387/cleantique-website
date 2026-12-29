@@ -13,7 +13,7 @@ quickAnswer: >-
   including car fumigation. Every job starts with an inspection, a written product and re-entry time, and a follow-up
   visit built into the quote. Serves Nairobi and surrounding towns; WhatsApp +254 793 329 293 for a free quote.
 image: technician-thermal-fogging-courtyard
-gallery: [fumigation-technician-protective-suit, technician-applying-indoor-pest-treatment]
+gallery: [fumigation-technician-protective-suit, pest-technician-in-office]
 highlights: [Inspection before treatment, Product and re-entry time in writing, Follow-up included in the quote]
 whatsapp: pest control
 updated: 2026-11-03

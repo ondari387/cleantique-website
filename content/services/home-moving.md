@@ -12,8 +12,8 @@ quickAnswer: >-
   Cleantique moves houses in Nairobi, from bedsitters to four-bedroom homes, with a survey of both properties, a
   written price, furniture protection, boxes labelled by room, and reassembly at the new place. Packing service is
   available on request.
-image: couple-unpacking-boxes-new-home
-gallery: [movers-loading-boxes-into-truck, packed-boxes-and-covered-sofa-house-move]
+image: bedding-packed-in-storage-boxes
+gallery: [movers-loading-boxes-into-truck, organised-bedroom-shelves]
 highlights: [Survey of both properties, Packing service available, Reassembly at the other end]
 whatsapp: a house move
 updated: 2026-11-03

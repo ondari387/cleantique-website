@@ -12,8 +12,8 @@ quickAnswer: >-
   Cleantique's office cleaning in Nairobi is scheduled outside your working hours, against a written scope, with
   quality checks built in so standards stay consistent month after month. Your team arrives to a clean office without
   disruption to the working day.
-image: modern-office-lounge-interior
-gallery: [gloved-hand-wiping-cabinet-handle, cleaner-holding-cleaning-supplies]
+image: office-cleaning-trolley
+gallery: [wiping-black-worktop, basket-of-cleaning-supplies]
 highlights: [Out-of-hours scheduling, Written scope and schedule, Quality checks and reviews]
 whatsapp: office cleaning
 updated: 2026-11-03

@@ -11,17 +11,17 @@ export const metadata = buildMetadata({
   title: page.seoTitle,
   description: page.description,
   path: "/about/",
-  image: "cleaner-holding-cleaning-supplies",
+  image: "basket-of-cleaning-supplies",
 });
 
 type Review = { name: string; area: string; service: string; text: string };
 
 export default function AboutPage() {
   const { reviews } = readJson<{ reviews: Review[] }>("reviews.json");
-  const wide = getImage("cleaning-team-in-kitchen-wide");
+  const wide = getImage("cleaning-gas-hob");
   return (
     <>
-      <PageHero crumbs={[{ name: "About us", path: "/about/" }]} title={page.h1} lede={page.lede} image="cleaner-holding-cleaning-supplies" />
+      <PageHero crumbs={[{ name: "About us", path: "/about/" }]} title={page.h1} lede={page.lede} image="basket-of-cleaning-supplies" />
 
       <section className="container grid gap-12 py-14 md:py-16 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-16">
         <article>

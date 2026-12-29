@@ -6,7 +6,7 @@ description: "What actually decides a house-moving quote in Nairobi, and how to 
 category: moving-relocation
 date: 2026-10-21
 author: Cleantique Solutions
-image: packed-boxes-and-covered-sofa-house-move
+image: bedding-packed-in-wheeled-boxes
 excerpt: "Moving costs depend on how much you own, how far it goes, how easy it is to get in and out, and how much of the work you want done for you. How quotes are built, and how to avoid surprises."
 services: [/services/moving-relocation/home-moving/, /services/moving-relocation/, /services/cleaning/residential-cleaning/]
 related: [house-moving-checklist-nairobi, choose-moving-company-nairobi, common-moving-mistakes]

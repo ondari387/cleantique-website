@@ -6,7 +6,7 @@ description: "How pianos, mirrors, glass, electronics, aquariums and plants are 
 category: moving-relocation
 date: 2026-11-10
 author: Cleantique Solutions
-image: packed-boxes-and-covered-sofa-house-move
+image: organised-bedroom-shelves
 excerpt: "Some items need more than a cardboard box. How pianos, mirrors, electronics, aquariums and plants are protected during a move, and what to flag to your movers before the day."
 services: [/services/moving-relocation/home-moving/, /services/moving-relocation/office-relocation/, /services/moving-relocation/]
 related: [house-moving-checklist-nairobi, common-moving-mistakes, choose-moving-company-nairobi]

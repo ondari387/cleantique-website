@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Kitengela with pest control for homes on newer or previously open plots, cleaning for houses and
   compounds, and household moving in and out of the area. Inspection first, written quote before work starts.
   WhatsApp +254 793 329 293.
-image: pest-control-worker-spraying-building
+image: pest-technician-in-office
 updated: 2026-11-26
 highlights:
   - "Pest control for homes built on newer or previously open plots, where early rodent and mosquito activity is common"

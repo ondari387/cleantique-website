@@ -6,7 +6,7 @@ description: "A practical office cleaning checklist with daily, weekly, monthly 
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: gloved-hand-wiping-cabinet-handle
+image: office-cleaning-trolley
 excerpt: "Daily, weekly, monthly and periodic tasks for workstations, washrooms, kitchenettes and shared areas, and how to turn them into a scope your cleaning provider can be held to."
 services: [/services/cleaning/office-cleaning/, /services/pest-control/, /services/moving-relocation/office-relocation/]
 related: [cleaning-services-cost-nairobi, office-relocation-checklist, how-often-pest-control]

@@ -6,7 +6,7 @@ description: "Why some Nairobi tenancy agreements require fumigation before move
 category: pest-control
 date: 2026-10-29
 author: Cleantique Solutions
-image: packed-boxes-and-covered-sofa-house-move
+image: living-room-with-cleaning-equipment
 excerpt: "Some leases require the outgoing tenant to arrange fumigation before handover. Here is why, what it typically covers, and how to combine it with your move."
 services: [/services/pest-control/, /services/moving-relocation/home-moving/, /services/cleaning/residential-cleaning/]
 related: [fumigation-certificate-kenya, move-in-move-out-cleaning, house-moving-checklist-nairobi]

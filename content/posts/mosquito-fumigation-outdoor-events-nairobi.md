@@ -6,7 +6,7 @@ description: "When to book mosquito fumigation before an outdoor wedding or gard
 category: pest-control
 date: 2026-12-10
 author: Cleantique Solutions
-image: outdoor-mosquito-fogging-treatment
+image: mosquito-close-up
 excerpt: "A compound that looks fine in the afternoon can be unbearable by the time an evening event starts. Here is when to book treatment, how long it holds, and what affects whether it lasts through the night."
 services: [/services/pest-control/mosquito-control/, /services/pest-control/]
 related: [mosquito-control-nairobi-home, how-often-pest-control, fumigation-cost-nairobi]

@@ -6,7 +6,7 @@ description: "A room-by-room post-construction cleaning checklist for Kenyan new
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: cleaner-wiping-wooden-table
+image: cleaner-with-bucket-and-supplies
 excerpt: "The builders have left, but the dust has not. A room-by-room checklist for cleaning a new build or renovation properly, in the right order, without damaging new finishes."
 services: [/services/cleaning/post-construction-cleaning/, /services/cleaning/residential-cleaning/, /services/pest-control/]
 related: [cleaning-services-cost-nairobi, move-in-move-out-cleaning, deep-cleaning-vs-regular-cleaning]

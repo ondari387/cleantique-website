@@ -13,7 +13,7 @@ quickAnswer: >-
   skirting, and a second visit 10 to 14 days later to catch newly hatched bugs. Two treatments are included in the
   quote, with a preparation checklist provided beforehand.
 image: bed-bug-on-bedding-close-up
-gallery: [bed-bug-treatment-in-bedroom, technician-vacuuming-cushion]
+gallery: [bed-bug-treatment-in-bedroom, inspecting-bed-for-bed-bugs]
 highlights: [Two treatments included, Preparation checklist provided, Discreet arrival on request]
 whatsapp: bed bug control
 updated: 2026-11-03

@@ -6,7 +6,7 @@ description: "Where mosquitoes breed around Nairobi homes, practical steps to cu
 category: pest-control
 date: 2026-10-21
 author: Cleantique Solutions
-image: mosquito-feeding-on-skin
+image: mosquito-holding-criminal-sign
 excerpt: "Most mosquito problems start within a short walk of your bedroom. How to find and remove breeding sites, protect your home, and decide whether spraying or fogging will help."
 services: [/services/pest-control/mosquito-control/, /services/pest-control/]
 related: [how-often-pest-control, fumigation-cost-nairobi, rats-in-the-house-signs-of-rodents]

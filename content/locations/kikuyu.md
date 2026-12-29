@@ -8,7 +8,7 @@ lede: "Kikuyu's rapid residential growth along the Nairobi-Naivasha highway and 
 quickAnswer: >-
   Cleantique serves Kikuyu with cleaning and pest control for newer residential plots and estates, and household
   moving in and out of the area. Inspection first, written quote before work starts. WhatsApp +254 793 329 293.
-image: packed-boxes-and-covered-sofa-house-move
+image: bedding-packed-in-wheeled-boxes
 updated: 2026-11-26
 highlights:
   - "Pest control for newer plots and estates along the Kikuyu Road and highway corridor"

@@ -6,7 +6,7 @@ description: "The difference between a deep clean and a regular clean, room by r
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: steam-cleaning-sofa-upholstery
+image: mattress-dust-mites-illustration
 excerpt: "A regular clean keeps a home in good order. A deep clean resets it. Here is what each covers, room by room, and how to decide which your home needs right now."
 services: [/services/cleaning/residential-cleaning/, /services/cleaning/]
 related: [cleaning-services-cost-nairobi, prepare-home-for-professional-cleaning, move-in-move-out-cleaning]

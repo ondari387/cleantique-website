@@ -6,7 +6,7 @@ description: "How Airbnb hosts and guesthouse owners in Nairobi should handle a 
 category: pest-control
 date: 2026-12-09
 author: Cleantique Solutions
-image: bed-bug-on-mattress-close-up
+image: bed-bugs-under-fabric
 excerpt: "A bed bug report from a guest is a booking-calendar problem as much as a pest problem. Here is how to respond in the first 24 hours, how treatment is scheduled around turnovers, and how to stop it happening again."
 services: [/services/pest-control/bed-bug-control/, /services/pest-control/]
 related: [how-to-get-rid-of-bed-bugs-kenya, bed-bug-fumigation-can-you-stay-home, fumigation-certificate-kenya]

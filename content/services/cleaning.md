@@ -13,7 +13,7 @@ quickAnswer: >-
   written checklist agreed before work starts. The team brings its own equipment and materials, and returns to fix
   anything in scope that was missed, at no extra cost.
 image: mop-and-cleaning-supplies-on-tiled-floor
-gallery: [cleaning-team-in-kitchen-wide]
+gallery: [wiping-black-worktop, wiping-leather-sofa, living-room-with-cleaning-equipment, cleaning-gas-hob]
 highlights: [Written checklist agreed first, Equipment and materials provided, In-scope misses fixed at no cost]
 whatsapp: cleaning
 updated: 2026-11-03

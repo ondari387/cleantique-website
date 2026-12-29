@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Ngong with pest control for homes near open land and the Ngong Hills, cleaning for houses and
   compounds, and household moving in and out of the area. Inspection first, written quote before work starts.
   WhatsApp +254 793 329 293.
-image: outdoor-mosquito-fogging-treatment
+image: mosquito-close-up
 updated: 2026-11-26
 highlights:
   - "Mosquito and rodent control for homes near open land and the Ngong Hills"

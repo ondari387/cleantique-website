@@ -1,6 +1,6 @@
 # Image brief: replacing stock photography
 
-The new site launches with the 23 images migrated from the old site. Most are licensed stock (Pexels) and several do not look like Nairobi. Real photos of Cleantique's people and jobs are the single biggest trust upgrade available.
+Most of the 23 stock images migrated from the old site were replaced in December 2026 with images supplied by Cleantique. Real photos of Cleantique's people and jobs are the single biggest trust upgrade available.
 
 ## How to replace an image
 1. Save the photo as a landscape JPG/WebP, at least 1600px wide, with a descriptive filename (e.g. `cleantique-technician-bed-bug-inspection-kilimani.webp`).
@@ -31,7 +31,6 @@ Get written consent from anyone identifiable in a photo, avoid showing customers
 Use natural light, no heavy filters, real locations. Avoid AI-generated imagery.
 
 ## Images to replace first
-- `delivery-truck-at-loading-bay` (Japanese truck, visible foreign signage) — transport page hero.
 - `cargo-truck-on-open-highway` (generic, non-Kenyan landscape).
 - `modern-office-lounge-interior` (stock interior) — office pages.
 - Any image showing people who are clearly not in Kenya.

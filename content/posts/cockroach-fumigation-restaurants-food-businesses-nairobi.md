@@ -6,7 +6,7 @@ description: "How cockroach treatment for a working kitchen differs from home tr
 category: pest-control
 date: 2026-12-10
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: cockroaches-on-food
 excerpt: "A restaurant or food business cannot simply close for pest control the way a home can. Here is how treatment is scheduled around service, what stays food-safe, and what to have ready for a health inspection."
 services: [/services/pest-control/cockroach-control/, /services/pest-control/]
 related: [fumigation-certificate-kenya, how-often-pest-control, cockroaches-keep-coming-back-after-fumigation]

@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves South B with cleaning and pest control for its older apartment blocks and bungalow plots,
   including cockroach and rodent control, plus household moving. Inspection first, written quote before work starts.
   WhatsApp +254 793 329 293.
-image: cockroach-on-kitchen-floor
+image: cockroaches-beside-cooker
 updated: 2026-11-26
 highlights:
   - "Cockroach and rodent control suited to South B's older apartment buildings"

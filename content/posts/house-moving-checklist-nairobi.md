@@ -6,7 +6,7 @@ description: "A week-by-week house moving checklist for Nairobi: booking movers,
 category: moving-relocation
 date: 2026-10-21
 author: Cleantique Solutions
-image: person-carrying-moving-box
+image: bedding-packed-in-storage-boxes
 excerpt: "A week-by-week plan from four weeks out to your first night in the new home, with the Nairobi details people forget: estate gate notice, lift bookings, KPLC tokens and water."
 services: [/services/moving-relocation/home-moving/, /services/cleaning/residential-cleaning/, /services/pest-control/]
 related: [house-movers-cost-nairobi, common-moving-mistakes, move-in-move-out-cleaning]

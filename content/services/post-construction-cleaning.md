@@ -11,8 +11,8 @@ lede: "Builders' dust gets into everything, and ordinary cleaning does not shift
 quickAnswer: >-
   Cleantique's post-construction cleaning in Nairobi removes builders' dust, cement residue, grout haze, paint and
   adhesive in stages, using surface-safe methods tested first, and is scheduled to line up with your handover date.
-image: cleaner-holding-cleaning-supplies
-gallery: [cleaner-wiping-wooden-table, cleaning-team-in-kitchen-wide]
+image: cleaner-with-bucket-and-supplies
+gallery: [wiping-cooker-hood, cleaning-bathroom-tap]
 highlights: [Staged dust and residue removal, Surface-safe methods tested first, Scheduled to your handover]
 whatsapp: post-construction cleaning
 updated: 2026-10-21

@@ -6,7 +6,7 @@ description: "What to check before buying a used car in Kenya, the signs of cock
 category: pest-control
 date: 2026-11-07
 author: Cleantique Solutions
-image: german-cockroach-close-up
+image: cockroach-on-kitchen-floor
 excerpt: "A car's interior can carry a hidden cockroach or bed bug problem from its previous owner. What to check before you buy, and what to do if you find signs after."
 services: [/services/pest-control/car-fumigation/, /services/pest-control/cockroach-control/, /services/pest-control/bed-bug-control/]
 related: [does-fumigation-kill-household-pests, how-to-get-rid-of-bed-bugs-kenya, cockroach-infestation-kitchen]

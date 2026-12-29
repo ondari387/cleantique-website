@@ -6,7 +6,7 @@ description: "What to look for in a moving company in Nairobi, the questions to 
 category: moving-relocation
 date: 2026-10-21
 author: Cleantique Solutions
-image: couple-unpacking-boxes-new-home
+image: movers-loading-boxes-into-truck
 excerpt: "A good mover makes moving day boring, in the best way. What to look for, the questions to ask before you book, and the warning signs that a cheap quote will cost you later."
 services: [/services/moving-relocation/home-moving/, /services/moving-relocation/office-relocation/, /services/moving-relocation/]
 related: [house-movers-cost-nairobi, common-moving-mistakes, house-moving-checklist-nairobi]

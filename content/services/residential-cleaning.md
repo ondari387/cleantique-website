@@ -12,8 +12,8 @@ quickAnswer: >-
   Cleantique's residential cleaning in Nairobi covers deep cleans, regular upkeep, and move-in or move-out cleans for
   houses, flats and short-term rentals. You see a room-by-room checklist before work starts, and the team brings its
   own equipment and cleaning materials.
-image: cleaner-vacuuming-living-room
-gallery: [steam-cleaning-sofa-upholstery, cleaner-dusting-shelves]
+image: cleaner-wiping-ceiling-fan
+gallery: [sofa-extraction-cleaning, mattress-extraction-cleaning, carpet-extraction-cleaning, cleaning-bathroom-tap]
 highlights: ["Deep, regular or move-in/out cleans", "Checklist agreed in advance", "Equipment and materials provided"]
 whatsapp: residential cleaning
 updated: 2026-11-03

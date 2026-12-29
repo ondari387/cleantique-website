@@ -13,7 +13,7 @@ quickAnswer: >-
   residual spraying and outdoor fogging where needed, and showing you what to fix so mosquitoes do not simply come
   back after spraying.
 image: mosquito-feeding-on-skin
-gallery: [outdoor-mosquito-fogging-treatment, pest-control-worker-spraying-building]
+gallery: [mosquito-close-up, technician-thermal-fogging-courtyard]
 highlights: [Breeding-site survey first, Indoor residual spraying, Outdoor fogging where useful]
 whatsapp: mosquito control
 updated: 2026-10-21

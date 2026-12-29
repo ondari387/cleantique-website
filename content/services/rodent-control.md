@@ -13,7 +13,7 @@ quickAnswer: >-
   carcass removal and a check visit. The goal is removing rats or mice now and proofing the gaps they use so they do
   not return.
 image: rat-on-wooden-floor
-gallery: [brown-rat-foraging-outdoors, pest-control-worker-spraying-building]
+gallery: [rat-at-kitchen-sink, pest-technician-in-office]
 highlights: [Entry-point survey and proofing, Tamper-resistant bait stations, Carcass removal and check visit]
 whatsapp: rodent control
 updated: 2026-11-03

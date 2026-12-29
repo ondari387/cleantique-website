@@ -6,7 +6,7 @@ description: "What to look for in a pest control company in Kenya: the questions
 category: pest-control
 date: 2026-11-03
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: fumigation-technician-protective-suit
 excerpt: "Search for a pest control company in Kenya and you will find dozens of 'best' and 'top 10' lists. Here is how to judge a company for yourself: the questions to ask, the red flags, and what a proper quote looks like."
 services: [/services/pest-control/]
 related: [fumigation-cost-nairobi, how-often-pest-control, fumigation-certificate-kenya]

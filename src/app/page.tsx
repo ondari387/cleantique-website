@@ -13,7 +13,7 @@ export const metadata = buildMetadata({
   description:
     "Professional cleaning, fumigation and pest control, house and office moving, and goods transport for homes and businesses in Nairobi. Get a free quote.",
   path: "/",
-  image: "technician-applying-indoor-pest-treatment",
+  image: "technician-thermal-fogging-courtyard",
 });
 
 type FaqGroup = { group: string; items: { q: string; a: string; home?: boolean }[] };
@@ -53,9 +53,9 @@ const processByDivision = [
 
 const featured = [
   { href: "/services/pest-control/bed-bug-control/", image: "bed-bug-on-bedding-close-up", title: "Bed bug control", text: "Two treatments about 10 to 14 days apart, a thorough inspection of beds, frames and furniture, and a preparation checklist so the treatment works first time." },
-  { href: "/services/cleaning/residential-cleaning/", image: "steam-cleaning-sofa-upholstery", title: "Residential cleaning", text: "Deep cleans, weekly or fortnightly upkeep and move-out cleans for houses, flats and short-term rentals, against a checklist you see first." },
-  { href: "/services/moving-relocation/home-moving/", image: "couple-unpacking-boxes-new-home", title: "Home moving", text: "From a bedsitter to a family house: survey, written quote, furniture protection, dismantling and reassembly, and every box labelled by room." },
-  { href: "/services/cleaning/post-construction-cleaning/", image: "cleaner-wiping-wooden-table", title: "Post-construction cleaning", text: "Builders' dust, cement, grout haze, paint and adhesive removed in stages with surface-safe methods, timed to your handover." },
+  { href: "/services/cleaning/residential-cleaning/", image: "sofa-extraction-cleaning", title: "Residential cleaning", text: "Deep cleans, weekly or fortnightly upkeep and move-out cleans for houses, flats and short-term rentals, against a checklist you see first." },
+  { href: "/services/moving-relocation/home-moving/", image: "bedding-packed-in-storage-boxes", title: "Home moving", text: "From a bedsitter to a family house: survey, written quote, furniture protection, dismantling and reassembly, and every box labelled by room." },
+  { href: "/services/cleaning/post-construction-cleaning/", image: "cleaner-with-bucket-and-supplies", title: "Post-construction cleaning", text: "Builders' dust, cement, grout haze, paint and adhesive removed in stages with surface-safe methods, timed to your handover." },
 ];
 
 export default function HomePage() {
@@ -216,7 +216,7 @@ export default function HomePage() {
               No claims about being the biggest or the best. These are the working habits our clients can hold us to.
             </p>
             <div className="relative mt-8 aspect-[4/3] overflow-hidden rounded-[18px] bg-paper">
-              <Image src={getImage("fumigation-technician-protective-suit").src} alt={getImage("fumigation-technician-protective-suit").alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+              <Image src={getImage("woman-with-headphones-at-home").src} alt={getImage("woman-with-headphones-at-home").alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
             </div>
           </div>
           <dl className="grid gap-px overflow-hidden rounded-card bg-line ring-1 ring-line sm:grid-cols-2">

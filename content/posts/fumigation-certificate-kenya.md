@@ -6,7 +6,7 @@ description: "Who typically asks for a fumigation certificate in Kenya, what it 
 category: pest-control
 date: 2026-10-29
 author: Cleantique Solutions
-image: pest-control-worker-spraying-building
+image: pest-technician-in-office
 excerpt: "Landlords, lease agreements and some employers ask for proof of fumigation. Here is who usually asks, what a certificate should include, and how to get one."
 services: [/services/pest-control/]
 related: [end-of-lease-fumigation-nairobi, fumigation-cost-nairobi, how-often-pest-control]

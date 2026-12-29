@@ -13,7 +13,7 @@ quickAnswer: >-
   get in through bags, boxes or second-hand items. Private, taxi and fleet vehicles are treated, with a confirmed re-
   entry time before you drive off.
 image: fumigation-technician-protective-suit
-gallery: [technician-applying-indoor-pest-treatment, german-cockroach-close-up]
+gallery: [pest-technician-in-office, cockroaches-beside-cooker]
 highlights: [Cabin, boot and upholstery treated, Private, taxi and fleet vehicles, Re-entry time confirmed before you drive off]
 whatsapp: car fumigation
 updated: 2026-10-29

@@ -9,7 +9,7 @@ quickAnswer: >-
   Cleantique serves Kileleshwa with cleaning and pest control scoped to both older bungalow compounds and newer
   apartment blocks, plus household moving in and out of the area. Inspection first, written quote before work
   starts. WhatsApp +254 793 329 293.
-image: cleaner-wiping-wooden-table
+image: wiping-kitchen-worktop
 updated: 2026-11-26
 highlights:
   - "Cleaning and pest control scoped differently for bungalow compounds versus apartment blocks"

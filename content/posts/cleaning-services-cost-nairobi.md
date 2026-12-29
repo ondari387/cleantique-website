@@ -6,7 +6,7 @@ description: "What actually decides a cleaning quote in Nairobi - size, conditio
 category: cleaning
 date: 2026-10-21
 author: Cleantique Solutions
-image: cleaner-scrubbing-kitchen-counter
+image: scrubbing-glass-hob
 excerpt: "Cleaning prices depend on the size and condition of the space, the type of clean, the extras and how often you book. How quotes are built and how to compare them fairly."
 services: [/services/cleaning/, /services/cleaning/residential-cleaning/, /services/cleaning/office-cleaning/]
 related: [deep-cleaning-vs-regular-cleaning, prepare-home-for-professional-cleaning, office-cleaning-checklist]
